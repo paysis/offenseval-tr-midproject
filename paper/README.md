@@ -1,26 +1,12 @@
-# Paper and project files
+# Final report
 
-- `Team10_Research_Article_Draft_final.typ`: **final article**, Typst source using
-  the IEEE two-column template (`@preview/charged-ieee`).
-- `Team10_Research_Article_Draft_final_typst.pdf`: **final article PDF** built from
-  the Typst source. This is the revised version.
-- `archive/Team10_Research_Article_Draft_final.docx` / `archive/Team10_Research_Article_Draft_final.pdf`:
-  earlier Word draft and its PDF, kept for the record; where they differ from
-  the Typst PDF, the Typst PDF is authoritative.
-- `Team10_MidProject.pdf` / `.html`: archived mid-project presentation, kept for
-  the record; it is not the final project report.
+[IEEE Access report (PDF)](ieee-access/Team10_IEEE_Access.pdf) · [LaTeX source](ieee-access/main.tex) · [Build instructions](ieee-access/README.md) · [Citation review](ieee-access/citation-review.md)
 
-The generated file `generated.typ` supplies rows for Tables II–V, VII, X and XI. The two SVG figures are generated from archived
-scores. See [the regeneration commands](../docs/REPRODUCIBILITY.md).
-The original PNGs are in `archive/`.
+The [reproduction guide](../docs/REPRODUCIBILITY.md) explains how to regenerate the SVG figures from archived scores.
 
-Rebuild the Typst PDF from this directory:
+## Mid-project presentation
 
-```bash
-typst compile Team10_Research_Article_Draft_final.typ Team10_Research_Article_Draft_final_typst.pdf
-```
-
-The template uses TeX Gyre Termes and TeX Gyre Termes Math. On Ubuntu, install them with `sudo apt install tex-gyre`.
+[HTML slides](Team10_MidProject.html) · [PDF slides](Team10_MidProject.pdf)
 
 The archived mid-project deck is a self-contained fixed-stage HTML file (works
 offline after fonts cache); the PDF is its print rendering.
